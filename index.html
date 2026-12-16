@@ -239,14 +239,14 @@ function offer(list){
 }
 function reset(){offer([]);clearTimeout(bareTimer);hm.classList.remove('bare');hm.querySelector('.plate')?.remove()}
 const add=(icon,line)=>()=>{talk(line);anim('squish',500);burst(...mid(hm),[icon])};
-const enough="no, no. shiro is enough.";
+const enough="No, I am fasting";
 const film=line=>()=>{offer([]);talk(line);burst(...mid(hm),['🎬','🍿','🎞️'])};
 const acts={
   snack(){
     hm.classList.add('bare');
     hm.insertAdjacentHTML('beforeend',`<svg class="plate" viewBox="0 0 682 900">${PROPS.shiro}</svg>`);
     talk("shiro!! my favorite.");anim('squish',500);burst(...mid(hm),['🍲','✨']);
-    offer([['🥩 add meat',add('🥩',enough)],['🥚 add egg',add('🥚',enough)],['🥗 add salad',add('🥗',enough)],['🥖 make it ertib',add('🥖',"okay... ertib is the only exception.")]]);
+    offer([['🥩 add meat',add('🥩',enough)],['🥚 add egg',add('🥚',enough)],['🥗 add salad',add('🥗','ooh I love veggies')],['🥖 make it ertib',add('🥖',"okay... ertib is another exception.")]]);
   },
   movie(){
     talk("I am currently watching Hunger Games. pick what's next:");
